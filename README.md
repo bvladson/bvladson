@@ -63,21 +63,25 @@ Every release goes through the same gate: a snapshot of production's own numbers
 
 ---
 
-## 🚀 Selected projects
+## 🚀 Vladson Labs — Technology Ecosystem
 
-These repositories document **real engineering work**, including product implementation, systems integration, technical decisions, and operating software beyond initial deployment.
+**Vladson Labs** is the independent initiative under which I organize my technology projects.
+Each product has its own identity; the companies that use them keep theirs.
+
+These repositories document **real engineering work**: product implementation, systems
+integration, technical decisions, and operating software long after the first deployment.
 
 | Enterprise platforms | Infrastructure, automation & integrations |
 |:--|:--|
-| **[📊 BIOMIE v2](https://github.com/bvladson/biomie-v2)**<br/>Business intelligence platform for multiple companies, with analytics, inventory intelligence, financial views, and Python services.<br/>`TypeScript` `React` `PostgreSQL` `Python` | **[⚙️ Ubuntu VPS Infrastructure](https://github.com/bvladson/infra-vps-ubuntu)**<br/>Production infrastructure patterns, container operations, secure deployments, health checks, backups, and rollback procedures.<br/>`Linux` `Docker` `Nginx` `Bash` |
-| **[🌐 MAG Website + CRM](https://github.com/bvladson/mag-site-crm)**<br/>Corporate website and commercial workspace: catalog, CRM, sales workflows, proposals, and ERP/WhatsApp integration.<br/>`React` `TypeScript` `SQLite` | **[🤖 MAG AI](https://github.com/bvladson/mag-ai)**<br/>Local language model infrastructure, internal gateway, isolation, validation, and enterprise AI integration.<br/>`Ollama` `Node.js` `Docker` |
-| **[🏗️ BIOMIE v1](https://github.com/bvladson/biomie-v1)**<br/>First-generation PHP business intelligence system, with modular application layers, integration contracts, and data governance.<br/>`PHP 8` `MariaDB` `Nginx` | **[🔧 ERPNext Brazilian Localization](https://github.com/bvladson/vsb-erp-ptbr)**<br/>Portuguese (Brazil) document and print templates, with validation of real PDF output.<br/>`ERPNext` `Frappe` `Jinja` |
-| **[🗂️ MAG Base](https://github.com/bvladson/mag-base)**<br/>Enterprise task management customization, localization, scripted releases, and validation.<br/>`PHP` `MariaDB` `Python` | **[🏢 VSB Corporate Website](https://github.com/bvladson/vsb-site-institucional)**<br/>Business site with headless content management, lead capture, and automated production audits.<br/>`TypeScript` `React` `WordPress` |
-| **[📱 MAG CRM Android](https://github.com/bvladson/mag-crm-android)**<br/>Native Android app for the sales team: WhatsApp inbox with photos, PDFs and voice notes, deal pipeline, proposals and catalog, over a dedicated CRM API. [Download 1.0.0](https://github.com/bvladson/mag-crm-android/releases/latest).<br/>`React Native` `Expo` `TypeScript` | |
+| **[📊 Alvorumo](https://github.com/bvladson/alvorumo-v2)**<br/>Business intelligence platform for multiple companies, with analytics, inventory intelligence, financial views, and Python services.<br/>`TypeScript` `React` `PostgreSQL` `Python` | **[⚙️ Fortearco](https://github.com/bvladson/fortearco-infrastructure)**<br/>Production infrastructure patterns, container operations, secure deployments, health checks, backups, and rollback procedures.<br/>`Linux` `Docker` `Nginx` `Bash` |
+| **[🌐 Elofarol](https://github.com/bvladson/elofarol-web)**<br/>Corporate website and commercial workspace: catalog, CRM, sales workflows, proposals, and ERP/WhatsApp integration.<br/>`React` `TypeScript` `SQLite` | **[🤖 Sabelar AI](https://github.com/bvladson/sabelar-ai)**<br/>Local language model infrastructure, internal gateway, isolation, validation, and enterprise AI integration.<br/>`Ollama` `Node.js` `Docker` |
+| **[🏗️ Alvorumo v1 — Legacy Edition](https://github.com/bvladson/alvorumo-v1)**<br/>First-generation PHP business intelligence system, with modular application layers, integration contracts, and data governance.<br/>`PHP 8` `MariaDB` `Nginx` | **[🔧 Docalume](https://github.com/bvladson/docalume-ptbr)**<br/>Portuguese (Brazil) document and print templates, with validation of real PDF output.<br/>`ERPNext` `Frappe` `Jinja` |
+| **[🗂️ Pautelo](https://github.com/bvladson/pautelo)**<br/>Enterprise task management customization, localization, scripted releases, and validation.<br/>`PHP` `MariaDB` `Python` | **[🏢 Vitracora](https://github.com/bvladson/vitracora-web)**<br/>Business site with headless content management, lead capture, and automated production audits.<br/>`TypeScript` `React` `WordPress` |
+| **[📱 Elofarol Mobile](https://github.com/bvladson/elofarol-mobile)**<br/>Native Android app for the sales team: WhatsApp inbox with photos, PDFs and voice notes, deal pipeline, proposals and catalog, over a dedicated CRM API. [Download 1.0.0](https://github.com/bvladson/elofarol-mobile/releases/latest).<br/>`React Native` `Expo` `TypeScript` | |
 
 <div align="center">
 
-**[📑 Full project index](https://github.com/bvladson/portfolio)** — what each system solves, the stack,
+**[📑 Vladson Labs — full project index](https://github.com/bvladson/vladson-labs-portfolio)** — what each system solves, the stack,
 the architectural decisions and the incidents that shaped them.
 
 **[Explore all repositories →](https://github.com/bvladson?tab=repositories)**
